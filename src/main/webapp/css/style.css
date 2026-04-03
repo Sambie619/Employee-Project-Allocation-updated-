@@ -1,0 +1,68 @@
+@charset "ISO-8859-1";
+
+body {
+	font-family: Arial;
+	margin: 0;
+}
+
+/* Top navbar (links) */
+.nav {
+	padding: 10px;
+}
+
+/* Center content (used in form + report pages) */
+.container {
+	width: 320px;
+	margin: 80px auto; /* center horizontally */
+	padding: 20px;
+	border: 1px solid #ccc;
+	border-radius: 10px;
+	background-color: #f9f9f9;
+}
+
+/* Inputs */
+input, select {
+	width: 100%;
+	padding: 8px;
+	margin-top: 5px;
+	margin-bottom: 10px; /* merged here */
+}
+
+/* Labels */
+label {
+	display: block;
+	margin-top: 10px;
+	font-weight: 500;
+}
+
+/* Submit button */
+input[type="submit"] {
+	margin-top: 15px;
+	cursor: pointer;
+}
+
+/* Center table */
+table {
+	margin: 0 auto;
+	border-collapse: collapse;
+}
+
+/* Login page special center */
+body.login-page {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+* {
+	box-sizing: border-box;
+}
+/* Login box */
+.login-container {
+	width: 300px;
+	padding: 20px;
+	border: 1px solid #ccc;
+	border-radius: 10px;
+	background-color: #f9f9f9;
+}
